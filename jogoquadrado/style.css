@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #d573fc;
+
+}
+
+h1 {
+    color: #333;
+
+}
+
+.game {
+    width: 600px;
+    height: 200px;
+    background-color: rgb(255, 0, 179);
+    border: 2px solid #333;
+    margin: 30px auto;
+    position: relative;
+    overflow: hidden;
+}
+
+#player {
+    width: 30px;
+    height: 30px;
+    background-color: dodgerblue;
+    position: absolute;
+    bottom: 0;
+    left: 50px;
+}
+
+#playerdois {
+    width: 30px;
+    height: 30px;
+    background-color: green;
+    position: absolute;
+    bottom: 0;
+    left:100px;
+}
+
+
+#obstacle {
+    width: 30px;
+    height: 30px;
+    background-color: crimson;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    animation: moveObstacle 0.59s linear infinite;
+}
+
+@keyframes moveObstacle {
+    0% {
+        right: -30px;
+    }
+    100% {
+        right: 600px;
+    }
+}
+
+.jump {
+    animation: jump 0.5s ease-out;
+
+} 
+
+@keyframes jump{
+    0% {
+        bottom: 0;
+    }
+    50% {
+        bottom: 80px;
+    }
+    100% {
+        bottom: 0;
+    }
+    
+}
+
+
+
+.jump2 {
+    animation: jump2 0.5s ease-out;
+     
+}
+@keyframes jump2{
+    0% {
+        bottom: 0;
+    }
+    50% {
+        bottom: 80px;
+    }
+    100% {
+        bottom: 0;
+    }
+    
+}
